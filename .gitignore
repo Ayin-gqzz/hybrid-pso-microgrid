@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# C/C++ build artifacts
+*.obj
+*.exe
+*.o
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+
+# VS Code
+.vscode/
+
+# Claude Code
+.claude/
+
+# Experiment results (generated images)
+实验结果/
+
+# Working copy (duplicates of root files)
+混合PSO微电网优化调度/
+
+# IDE
+*.suo
+*.user
+*.ncb
+*.sdf
+*.opensdf
+.vs/
